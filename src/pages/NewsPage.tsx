@@ -45,15 +45,15 @@ export default function NewsPage() {
         </div>
       </div>
 
-      <div className="mx-auto max-w-[1400px] px-6 py-12 lg:px-10">
+      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 py-8 sm:py-12 lg:px-10">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#DDD8CE] pb-6 mb-10">
-          <div className="flex flex-wrap gap-2">
+          <div className="flex gap-2 overflow-x-auto no-scrollbar pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0">
             {CATEGORIES.map((c) => (
               <button
                 key={c}
                 type="button"
                 onClick={() => setCat(c)}
-                className={`px-3 py-1.5 text-[12px] rounded-[2px] border cursor-pointer ${
+                className={`px-3 py-1.5 text-[12px] rounded-[2px] border cursor-pointer whitespace-nowrap shrink-0 ${
                   cat === c
                     ? 'border-[#102C29] bg-[#102C29] text-white'
                     : 'border-[#DDD8CE] bg-white text-[#565C60] hover:text-[#102C29]'
