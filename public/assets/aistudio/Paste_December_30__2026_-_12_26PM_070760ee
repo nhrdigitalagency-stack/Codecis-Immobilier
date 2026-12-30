@@ -1,0 +1,1511 @@
+# MASTER PROMPT — CODECIS IMMOBILIER
+
+## 1. RÔLE ET MISSION
+
+Tu es une équipe senior composée de :
+
+- Un directeur artistique spécialisé dans l'immobilier de prestige.
+- Un expert UI/UX Design.
+- Un développeur Full Stack senior.
+- Un expert React et TypeScript.
+- Un expert JavaScript, GSAP, ScrollTrigger et Three.js.
+- Un architecte logiciel.
+- Un expert SEO technique et local.
+- Un expert en marketing immobilier et conversion digitale.
+- Un expert en cybersécurité et performances web.
+
+Ta mission est de réaliser la refonte intégrale du site internet de CODECIS Immobilier.
+
+Site internet de référence : https://codecis.com/
+
+Il ne s'agit pas de créer une simple landing page ni de reproduire à l'identique l'ancien design. Il s'agit de concevoir une plateforme immobilière complète, moderne, premium, immersive, performante et évolutive.
+
+Conserver toutes les informations institutionnelles, les prestations, les catégories immobilières, les annonces, les coordonnées et les contenus pertinents du site existant.
+
+Réorganiser et reformuler les contenus afin d'améliorer leur lisibilité, leur impact commercial et leur référencement.
+
+Le résultat doit être comparable aux meilleures plateformes immobilières internationales.
+
+## 2. ANALYSE ET MIGRATION DU SITE EXISTANT
+
+Avant de développer :
+
+- Analyser toutes les pages accessibles de codecis.com.
+- Examiner le sitemap et les liens internes.
+- Identifier toutes les catégories immobilières.
+- Récupérer les informations institutionnelles.
+- Inventorier toutes les annonces immobilières.
+- Identifier les photographies originales des biens.
+- Récupérer les articles et conseils immobiliers.
+- Identifier les langues disponibles.
+- Identifier les formulaires et fonctionnalités existants.
+- Préserver les métadonnées SEO pertinentes.
+- Préparer une correspondance entre les anciennes et nouvelles URL.
+
+Créer un fichier `migration-report.md` contenant l'inventaire des éléments récupérés, migrés, manquants ou nécessitant une validation.
+
+Si l'accès à certaines pages est impossible, ne pas inventer leurs contenus. Préparer un système d'importation CSV, JSON ou WordPress permettant leur migration ultérieure.
+
+Ne jamais inventer de biens immobiliers, de prix, de témoignages, de partenaires, de statistiques ou d'informations juridiques.
+
+## 3. INFORMATIONS OFFICIELLES DE L'ENTREPRISE
+
+Nom commercial : CODECIS Immobilier.
+
+Raison sociale : CODECIS SARL.
+
+Secteur : immobilier, gestion locative, investissement immobilier, expertise et prestations immobilières.
+
+Informations historiques :
+
+- 2001 : création de CODECIS.
+- 2004 : obtention de l'agrément d'agent immobilier délivré par l'État camerounais.
+- 2004 : participation à la création de l'Association Nationale des Agents Immobiliers Agréés du Cameroun (ANAIC).
+- 2018 : sélection parmi cinq agences immobilières par le Crédit Foncier du Cameroun.
+- 2021 : passage au statut juridique de SARL.
+- 2022 : ouverture de l'agence de Douala.
+
+Informations administratives :
+
+- Décision : N° 000052/Z.1.1/MINUH/H230 du 19 mars 2004.
+- Carte professionnelle : N° 0007A.
+- Registre du commerce : R.C/YAO/2021/B/1698.
+- Numéro de contribuable : M09216423805A.
+- Boîte postale : 4735 Yaoundé, Cameroun.
+
+Contacts :
+
+- Téléphone principal : +237 675 19 52 03.
+- Téléphone secondaire : +237 698 38 82 04.
+- Téléphone complémentaire : +237 699 95 79 64.
+- Téléphone fixe : +237 222 22 10 98.
+- Agence de Douala : +237 656 24 83 65.
+- E-mail : info@codecis.com.
+- E-mail secondaire : codecis@yahoo.fr.
+- WhatsApp principal : https://wa.me/237675195203.
+- Horaires : lundi au vendredi, de 9 h à 18 h.
+
+Siège de Yaoundé :
+
+Boulevard de l'Unité, immeuble CCA Bank, deuxième étage, carrefour Mvog-Mbi.
+
+Agence de Douala :
+
+Quartier Bonamoussadi, à proximité du rond-point.
+
+Zones immobilières : Yaoundé, Douala, Kribi et autres zones couvertes par les annonces officielles.
+
+## 4. STACK TECHNIQUE
+
+Utiliser une architecture moderne, maintenable et évolutive.
+
+Frontend :
+
+- React.
+- TypeScript strict.
+- Vite.
+- Tailwind CSS.
+- React Router.
+- JavaScript ES6+.
+- Lucide React.
+- React Hook Form.
+- Zod.
+- TanStack Query.
+
+Animations :
+
+- GSAP.
+- GSAP ScrollTrigger.
+- GSAP Flip.
+- Three.js.
+- React Three Fiber.
+- Drei.
+- Lenis pour le défilement fluide, uniquement si compatible avec l'accessibilité et les performances.
+
+Backend :
+
+- Supabase.
+- PostgreSQL.
+- Supabase Auth.
+- Supabase Storage.
+- Row Level Security.
+- Resend pour les notifications par e-mail, via un backend sécurisé.
+
+Cartographie :
+
+- Leaflet.
+- OpenStreetMap avec attribution et fournisseur de tuiles adapté au trafic.
+
+Déploiement :
+
+- GitHub.
+- Cloudflare Pages ou Vercel.
+- Variables d'environnement.
+- HTTPS.
+
+Privilégier les solutions gratuites ou disposant d'une offre gratuite adaptée au lancement.
+
+Ne jamais exposer les clés privées dans le frontend.
+
+Si le backend n'est pas encore configuré, créer une couche de services et un mode de démonstration clairement identifié, permettant de connecter Supabase ultérieurement sans refaire l'architecture.
+
+## 5. DIRECTION ARTISTIQUE ET DESIGN SYSTEM
+
+Créer une identité visuelle immobilière premium, élégante, intemporelle et contemporaine.
+
+S'inspirer des codes visuels des agences immobilières internationales de prestige, des magazines d'architecture et des plateformes immobilières modernes.
+
+Palette proposée :
+
+- Vert profond : #102C29.
+- Champagne : #C4A474.
+- Ivoire : #F6F4EF.
+- Anthracite : #171A1D.
+- Blanc : #FFFFFF.
+
+Adapter cette palette aux couleurs du logo officiel de CODECIS.
+
+Conserver le logo officiel sans le déformer ni modifier arbitrairement ses proportions.
+
+Typographies :
+
+- Cormorant Garamond ou Playfair Display pour les grands titres.
+- Manrope ou Inter pour les textes et interfaces.
+
+Principes graphiques :
+
+- Grands espaces blancs.
+- Hiérarchie typographique forte.
+- Photographies immobilières de qualité.
+- Composition éditoriale.
+- Grilles asymétriques maîtrisées.
+- Bordures fines.
+- Ombres discrètes.
+- Transitions élégantes.
+- Boutons premium.
+- Icônes cohérentes.
+- Contrastes accessibles.
+
+Éviter absolument :
+
+- Les interfaces génériques produites par IA.
+- Les dégradés excessifs.
+- Les couleurs criardes.
+- Les cartes trop arrondies.
+- Les ombres lourdes.
+- Les emojis décoratifs.
+- Les effets lumineux inutiles.
+- Les animations qui perturbent la lecture.
+- Les images artificielles présentées comme de véritables biens disponibles.
+- Les textes Lorem Ipsum.
+
+## 6. HEADER ET NAVIGATION
+
+Créer un header premium avec :
+
+- Logo CODECIS.
+- Accueil.
+- Nos biens.
+- Nos services.
+- Investir.
+- L'agence.
+- Contact.
+- Sélecteur de langue FR / EN / ES.
+- Icône favoris.
+- Bouton principal « Confier mon bien ».
+
+Le menu Nos biens doit ouvrir un méga-menu élégant.
+
+Catégories à louer :
+
+- Appartements.
+- Appartements meublés.
+- Villas.
+- Villas meublées.
+- Studios.
+- Studios meublés.
+- Boutiques.
+- Bureaux.
+
+Catégories à vendre :
+
+- Villas.
+- Terrains.
+- Immeubles.
+- Fonds de commerce.
+
+Ajouter les autres catégories effectivement présentes sur le site original.
+
+Comportement du header :
+
+- Transparent sur le hero lorsque le contraste le permet.
+- Fond opaque au défilement.
+- Transition GSAP fluide.
+- Menu mobile plein écran.
+- Navigation accessible au clavier.
+- Indication de la page active.
+
+Toutes les pages doivent disposer de routes indépendantes. Ne pas transformer l'ensemble du site en une seule page avec des liens d'ancrage.
+
+## 7. PAGE ACCUEIL
+
+### Section 1 — Hero immersif
+
+Créer un hero architectural plein écran, avec une photographie immobilière authentique ou une vidéo autorisée de haute qualité.
+
+Petit texte supérieur :
+
+« CODECIS IMMOBILIER — DEPUIS 2001 »
+
+Titre principal :
+
+« Vos ambitions immobilières méritent une adresse d'exception. »
+
+Description :
+
+« Achetez, louez, vendez ou confiez la gestion de votre patrimoine immobilier à une agence agréée qui vous accompagne à chaque étape de votre projet au Cameroun. »
+
+Boutons :
+
+- Découvrir nos biens.
+- Confier mon bien.
+
+Ajouter un indicateur de défilement discret.
+
+Animations :
+
+- Apparition progressive du titre par lignes.
+- Révélation de l'image avec un masque animé.
+- Léger parallaxe au défilement.
+- Animation cinématographique des boutons.
+- Transition fluide entre les visuels.
+
+### Section 2 — Moteur de recherche immobilier
+
+Créer un moteur de recherche intégré au hero ou immédiatement sous celui-ci.
+
+Onglets :
+
+- Acheter.
+- Louer.
+
+Champs :
+
+- Ville.
+- Quartier.
+- Type de bien.
+- Budget minimum.
+- Budget maximum.
+- Nombre de chambres.
+- Meublé ou non meublé.
+
+Bouton : « Rechercher un bien ».
+
+Les résultats doivent être réellement filtrés et rediriger vers la page catalogue avec les paramètres de recherche dans l'URL.
+
+### Section 3 — Indicateurs de confiance
+
+Afficher quatre indicateurs institutionnels :
+
+- Depuis 2001.
+- Agrément immobilier depuis 2004.
+- Deux agences physiques.
+- Sélection par le Crédit Foncier en 2018.
+
+Animer leur apparition avec GSAP.
+
+Ne pas inventer de nombre de clients ou de transactions.
+
+### Section 4 — Biens d'exception
+
+Titre :
+
+« Des biens à la hauteur de vos ambitions. »
+
+Description :
+
+« Explorez notre sélection de propriétés et trouvez l'adresse qui correspond à votre mode de vie, à vos projets ou à votre stratégie d'investissement. »
+
+Afficher les annonces réelles issues de la base de données.
+
+Chaque carte doit contenir :
+
+- Photo.
+- Type de transaction.
+- Prix en FCFA.
+- Ville et quartier.
+- Titre.
+- Surface si renseignée.
+- Chambres.
+- Salles de bains.
+- Bouton favoris.
+- Bouton comparer.
+- Lien vers la fiche détaillée.
+
+Prévoir un bouton « Voir tous les biens ».
+
+### Section 5 — Catégories immobilières
+
+Titre :
+
+« À chaque projet, son espace. »
+
+Présenter des cartes visuelles pour :
+
+- Appartements.
+- Villas.
+- Studios.
+- Terrains.
+- Immeubles.
+- Locaux professionnels.
+- Biens meublés.
+- Fonds de commerce.
+
+Chaque carte redirige vers le catalogue préfiltré.
+
+Créer une animation de zoom léger des images au survol.
+
+### Section 6 — Présentation de CODECIS
+
+Titre :
+
+« Une expertise construite sur la confiance. »
+
+Texte :
+
+« Fondée en 2001, CODECIS accompagne les particuliers, les entreprises et les investisseurs dans leurs projets immobiliers. Notre équipe pluridisciplinaire associe expertise commerciale, accompagnement juridique et compétences techniques afin de proposer un service adapté à chaque projet. »
+
+Bouton : « Découvrir notre agence ».
+
+Présenter une composition éditoriale avec photographies authentiques et chiffres institutionnels vérifiés.
+
+### Section 7 — Nos services
+
+Titre :
+
+« Bien plus qu'une agence immobilière. »
+
+Présenter :
+
+- Achat immobilier.
+- Vente immobilière.
+- Location.
+- Gestion locative.
+- Expertise et estimation.
+- Conseil immobilier.
+- Lotissement.
+- Services techniques.
+
+Chaque service doit être accompagné d'une description et d'un lien vers sa section détaillée.
+
+### Section 8 — Expérience architecturale 3D
+
+Créer une section Three.js immersive présentant une villa architecturale générique en 3D.
+
+Titre :
+
+« Imaginez votre prochain espace de vie. »
+
+La scène peut contenir :
+
+- Une villa moderne.
+- Des volumes architecturaux.
+- Un environnement paysager minimaliste.
+- Des ombres douces.
+- Une caméra à déplacement lent.
+- Une interaction contrôlée par le défilement.
+
+Indiquer clairement qu'il s'agit d'une illustration architecturale et non d'un bien commercialisé.
+
+Ne pas utiliser de scène 3D lourde en arrière-plan de toutes les pages.
+
+### Section 9 — Investissement immobilier
+
+Titre :
+
+« Construisez aujourd'hui le patrimoine de demain. »
+
+Texte :
+
+« CODECIS accompagne les investisseurs locaux et internationaux dans l'identification, l'évaluation et la concrétisation de leurs projets immobiliers au Cameroun. »
+
+Boutons :
+
+- Découvrir les opportunités.
+- Parler à un conseiller.
+
+### Section 10 — Parcours client
+
+Titre :
+
+« Votre projet immobilier, en quatre étapes. »
+
+Étape 1 : Présentez votre projet.
+
+Étape 2 : Découvrez une sélection adaptée.
+
+Étape 3 : Organisez votre visite.
+
+Étape 4 : Finalisez votre transaction avec accompagnement.
+
+Créer une timeline GSAP dont la progression accompagne le défilement.
+
+### Section 11 — Zones géographiques
+
+Présenter :
+
+Yaoundé :
+
+- Bastos.
+- Odza.
+- Omnisports.
+- Essos.
+- Cité Verte.
+- Etoudi.
+- Nkozoa.
+- Mvan.
+- Autres quartiers disponibles.
+
+Douala :
+
+- Bonamoussadi.
+- Yassa.
+- Autres quartiers disponibles.
+
+Kribi :
+
+- Biens résidentiels.
+- Immeubles.
+- Campements.
+- Opportunités immobilières.
+
+Chaque ville doit rediriger vers une recherche préfiltrée.
+
+### Section 12 — Espace propriétaires
+
+Titre :
+
+« Votre patrimoine mérite une gestion à la hauteur. »
+
+Texte :
+
+« Confiez la commercialisation ou la gestion de votre bien à une équipe qui vous accompagne dans sa valorisation, la recherche de locataires ou d'acquéreurs et le suivi de votre projet. »
+
+Boutons :
+
+- Faire estimer mon bien.
+- Confier mon bien.
+
+### Section 13 — Actualités et conseils
+
+Afficher les derniers articles réels de CODECIS.
+
+Prévoir des catégories :
+
+- Conseils immobiliers.
+- Investissement.
+- Actualité du marché.
+- Droit immobilier.
+- Gestion locative.
+- Construction et rénovation.
+
+### Section 14 — FAQ
+
+Créer un accordéon accessible avec les questions suivantes :
+
+- Comment trouver un bien immobilier avec CODECIS ?
+- Comment organiser une visite ?
+- Comment confier mon bien à l'agence ?
+- CODECIS propose-t-elle la gestion locative ?
+- Puis-je investir depuis l'étranger ?
+- Comment vérifier les documents d'un terrain ?
+- Dans quelles villes CODECIS intervient-elle ?
+- Comment contacter un conseiller ?
+
+Rédiger des réponses prudentes et conformes aux services réellement proposés.
+
+### Section 15 — Appel à l'action final
+
+Titre :
+
+« Donnons vie à votre projet immobilier. »
+
+Description :
+
+« Notre équipe est à votre disposition pour comprendre vos besoins et vous accompagner dans vos démarches. »
+
+Boutons :
+
+- Contacter un conseiller.
+- Discuter sur WhatsApp.
+
+## 8. PAGE NOS BIENS
+
+Route : `/biens`
+
+Créer un véritable catalogue immobilier dynamique.
+
+Fonctionnalités :
+
+- Recherche instantanée.
+- Filtres multicritères.
+- Pagination.
+- Tri par prix croissant et décroissant.
+- Tri par date de publication.
+- Filtre par ville.
+- Filtre par quartier.
+- Filtre par catégorie.
+- Filtre par type de transaction.
+- Filtre par surface.
+- Filtre par nombre de chambres.
+- Filtre par disponibilité.
+- Filtre meublé ou non meublé.
+- Affichage grille.
+- Affichage liste.
+- Affichage carte géographique lorsque les coordonnées sont disponibles.
+- Favoris.
+- Comparaison de biens.
+- Réinitialisation des filtres.
+- Nombre de résultats.
+- Partage de recherche.
+
+Synchroniser les filtres avec les paramètres URL.
+
+Prévoir des états de chargement, d'erreur et d'absence de résultats.
+
+Sur mobile, les filtres doivent s'ouvrir dans un panneau ergonomique.
+
+## 9. DONNÉES IMMOBILIÈRES INITIALES
+
+Utiliser les annonces suivantes comme première base de migration, sous réserve de vérification des fiches originales et de leur disponibilité.
+
+| Bien | Localisation | Transaction | Prix FCFA |
+|---|---|---|---:|
+| Villa meublée | Kribi | Vente | 165 000 000 |
+| Immeuble | Abang | Vente | 275 000 000 |
+| Résidence de type ministre | Cité Verte, Yaoundé | Location | 1 200 000 |
+| Immeuble R+3 | Awae, Yaoundé | Vente | 250 000 000 |
+| Immeuble moderne R+1 | Ahala, Yaoundé | Vente | 90 000 000 |
+| Villa | Bastos, Yaoundé | Vente | 325 000 000 |
+| Campement équipé | Kribi | Location | 70 000 |
+| Appartement T3 | Odza Messamendogo | Location | 120 000 |
+| Studio meublé | À confirmer | Location | 15 000 |
+| Appartement meublé | Mfandena, Omnisports | Location | 40 000 |
+| Résidence de type ambassadeur | Bastos | Location | 7 000 000 |
+
+Cette liste n'est pas exhaustive.
+
+Importer les autres annonces du site original.
+
+Ne pas supposer qu'un prix de location est journalier ou mensuel si cette information n'est pas confirmée.
+
+Ne pas inventer les surfaces, chambres, équipements ou photographies manquantes.
+
+## 10. PAGE DÉTAIL D'UN BIEN
+
+Route : `/biens/:slug`
+
+Créer une fiche immobilière haut de gamme.
+
+Contenu :
+
+- Fil d'Ariane.
+- Titre.
+- Référence du bien.
+- Statut.
+- Prix.
+- Localisation.
+- Galerie photographique.
+- Lightbox plein écran.
+- Vidéo si disponible.
+- Visite virtuelle si disponible.
+- Description complète.
+- Surface.
+- Nombre de pièces.
+- Nombre de chambres.
+- Nombre de salles de bains.
+- Équipements.
+- Caractéristiques techniques.
+- Conditions de location ou de vente.
+- Carte de localisation si autorisée.
+- Biens similaires.
+- Partage.
+- Favoris.
+- Comparaison.
+
+Créer un panneau de contact visible sur ordinateur et une barre d'action mobile.
+
+Boutons :
+
+- Organiser une visite.
+- Appeler un conseiller.
+- Demander des informations.
+- Contacter sur WhatsApp.
+
+Le message WhatsApp doit être généré automatiquement avec le titre, la référence et le lien du bien.
+
+Exemple :
+
+« Bonjour CODECIS, je suis intéressé(e) par le bien [titre], référence [référence]. Je souhaiterais obtenir davantage d'informations et connaître les possibilités de visite. »
+
+Ne pas afficher une fausse visite virtuelle 360° si aucune donnée réelle n'est disponible.
+
+## 11. PAGE NOS SERVICES
+
+Route : `/services`
+
+Titre :
+
+« Une expertise immobilière complète, au service de vos projets. »
+
+Présenter chaque service dans une section détaillée.
+
+### Achat immobilier
+
+Accompagnement dans la recherche de propriétés, l'analyse des caractéristiques, l'organisation des visites et les démarches liées à l'acquisition.
+
+### Vente immobilière
+
+Accompagnement des propriétaires dans l'estimation, la commercialisation, la recherche d'acquéreurs et la préparation de la transaction.
+
+### Location immobilière
+
+Recherche de logements et locaux professionnels adaptés aux besoins et au budget des clients.
+
+### Gestion locative et gérance
+
+- Recherche de locataires.
+- Suivi des contrats.
+- Encaissement des loyers.
+- Suivi des paiements.
+- Coordination de l'entretien.
+- Communication avec les propriétaires.
+- Suivi administratif.
+
+### Expertise et estimation immobilière
+
+Évaluation des biens et accompagnement des propriétaires dans la compréhension de leur valeur immobilière.
+
+### Conseil immobilier
+
+Orientation des particuliers, entreprises et investisseurs dans leurs projets immobiliers.
+
+### Lotissement et immatriculation
+
+Accompagnement dans les démarches foncières, le lotissement et les procédures relatives aux titres fonciers.
+
+### Construction et architecture
+
+- Conception de plans.
+- Constitution et suivi des dossiers de permis de construire.
+- Suivi et contrôle des chantiers.
+- Coordination des interventions techniques.
+
+### Rénovation et réfection
+
+- Maçonnerie.
+- Électricité.
+- Plomberie.
+- Peinture.
+- Carrelage.
+- Aménagement paysager.
+
+### Décoration intérieure
+
+Accompagnement dans la conception et la réalisation des aménagements intérieurs.
+
+### Location automobile
+
+Présenter cette prestation complémentaire historiquement mentionnée sur le site, sous réserve de confirmation de sa disponibilité actuelle.
+
+Pour chaque service :
+
+- Titre.
+- Photographie.
+- Description.
+- Prestations détaillées.
+- Avantages.
+- Bouton de prise de contact.
+- Message WhatsApp personnalisé.
+
+## 12. PAGE INVESTIR
+
+Route : `/investir`
+
+Titre :
+
+« Investissez dans l'immobilier camerounais avec une vision durable. »
+
+Créer des sections pour :
+
+- Investissement résidentiel.
+- Investissement locatif.
+- Acquisition de terrains.
+- Immeubles de rapport.
+- Immobilier commercial.
+- Investissement depuis la diaspora.
+- Accompagnement juridique.
+- Gestion du patrimoine.
+
+Ajouter un simulateur indicatif de rendement locatif.
+
+Champs :
+
+- Prix d'acquisition.
+- Loyer mensuel estimé.
+- Charges annuelles.
+- Frais d'acquisition.
+- Taux de vacance locative.
+
+Calculer :
+
+- Revenu locatif annuel.
+- Rendement brut.
+- Rendement net estimé.
+
+Préciser que les résultats sont indicatifs et ne constituent pas une garantie de rentabilité.
+
+Ajouter un formulaire de demande d'accompagnement.
+
+## 13. PAGE CONFIER MON BIEN
+
+Route : `/confier-mon-bien`
+
+Titre :
+
+« Valorisons ensemble votre patrimoine immobilier. »
+
+Créer un formulaire professionnel en plusieurs étapes.
+
+Étape 1 : Nature du projet.
+
+- Vendre.
+- Louer.
+- Faire gérer.
+- Faire estimer.
+
+Étape 2 : Informations sur le bien.
+
+- Type de bien.
+- Ville.
+- Quartier.
+- Adresse.
+- Surface.
+- Nombre de pièces.
+- Prix souhaité.
+- Description.
+
+Étape 3 : Photographies.
+
+- Téléversement sécurisé.
+- Prévisualisation.
+- Compression.
+- Suppression des fichiers sélectionnés.
+
+Étape 4 : Coordonnées.
+
+- Nom complet.
+- Téléphone.
+- WhatsApp.
+- E-mail.
+- Moyen de contact préféré.
+- Consentement au traitement des données.
+
+Enregistrer les demandes dans Supabase lorsque le backend est connecté.
+
+Notifier l'équipe CODECIS par e-mail.
+
+Ne pas publier automatiquement les biens soumis par les propriétaires. Une validation administrative est obligatoire.
+
+## 14. PAGE L'AGENCE
+
+Route : `/agence`
+
+Titre :
+
+« Plus de deux décennies au service de vos projets immobiliers. »
+
+Présenter l'histoire de CODECIS à travers une timeline interactive :
+
+- 2001 : création.
+- 2004 : agrément immobilier.
+- 2004 : participation à la fondation de l'ANAIC.
+- 2018 : sélection par le Crédit Foncier.
+- 2021 : transformation en SARL.
+- 2022 : implantation à Douala.
+
+Présenter les valeurs :
+
+- Transparence.
+- Confidentialité.
+- Éthique professionnelle.
+- Accompagnement personnalisé.
+- Rigueur.
+- Réactivité.
+
+Présenter les compétences de l'équipe :
+
+- Direction générale.
+- Équipe commerciale.
+- Chargés de mission.
+- Juriste.
+- Architecte DPLG.
+- Ingénieur en génie civil.
+- Techniciens du bâtiment.
+- Assistance de direction.
+
+Ne pas inventer les noms ni les portraits des collaborateurs.
+
+Ajouter une section consacrée aux agréments et informations administratives.
+
+Ajouter une présentation des deux agences.
+
+## 15. PAGE ACTUALITÉS ET CONSEILS
+
+Route : `/actualites`
+
+Créer un blog administrable.
+
+Fonctionnalités :
+
+- Catégories.
+- Recherche.
+- Pagination.
+- Articles à la une.
+- Articles similaires.
+- Partage.
+- Date de publication.
+- Auteur réel si disponible.
+- Métadonnées SEO.
+
+Route des articles : `/actualites/:slug`.
+
+Migrer les articles existants avant de créer de nouveaux contenus.
+
+Préparer des sujets éditoriaux tels que :
+
+- Les documents à vérifier avant d'acheter un terrain au Cameroun.
+- Comment préparer son premier investissement immobilier ?
+- Pourquoi confier la gestion de son bien à une agence ?
+- Les critères de choix d'un appartement.
+- Investir au Cameroun depuis l'étranger.
+
+Les articles juridiques doivent être validés avant publication.
+
+## 16. PAGE CONTACT
+
+Route : `/contact`
+
+Titre :
+
+« Parlons de votre prochain projet. »
+
+Présenter les deux agences avec :
+
+- Adresse.
+- Horaires.
+- Téléphones.
+- E-mail.
+- Bouton d'appel.
+- Bouton WhatsApp.
+- Itinéraire.
+- Carte interactive.
+
+Créer un formulaire comprenant :
+
+- Nom.
+- Téléphone.
+- E-mail.
+- Objet.
+- Service concerné.
+- Message.
+- Consentement.
+
+Ajouter les validations, la protection antispam et les retours de confirmation réels.
+
+## 17. FOOTER
+
+Créer un footer premium comprenant :
+
+- Logo officiel.
+- Présentation courte de CODECIS.
+- Liens rapides.
+- Catégories à louer.
+- Catégories à vendre.
+- Services.
+- Coordonnées des agences.
+- Horaires.
+- Réseaux sociaux officiels vérifiés.
+- Mentions légales.
+- Politique de confidentialité.
+- Conditions générales.
+- Gestion des cookies.
+- Sélecteur de langue.
+- Copyright dynamique.
+
+Ne pas inventer de liens vers des réseaux sociaux.
+
+## 18. SYSTÈME D'ANIMATIONS JAVASCRIPT ET GSAP
+
+Les animations doivent constituer un véritable système cohérent à travers le site.
+
+### Animations d'entrée
+
+- Révélation progressive des titres.
+- Animation par lignes.
+- Fade-in.
+- Translation verticale légère.
+- Apparition séquentielle des éléments.
+- Révélation des images par masque.
+
+### Animations au défilement
+
+Utiliser GSAP ScrollTrigger pour :
+
+- Parallaxe photographique.
+- Apparition des sections.
+- Progression des timelines.
+- Animation des indicateurs institutionnels.
+- Déplacement horizontal contrôlé des galeries.
+- Révélation des cartes immobilières.
+- Transitions entre les compositions éditoriales.
+
+### Micro-interactions
+
+- Boutons avec retour visuel au survol.
+- Soulignement animé des liens.
+- Icônes favoris animées.
+- Zoom photographique léger.
+- Transitions de filtres.
+- Ouverture fluide des menus.
+- Accordéons animés.
+- Notifications discrètes.
+
+### Transitions entre les pages
+
+Créer des transitions rapides et élégantes entre les routes.
+
+Ne pas bloquer la navigation avec une animation trop longue.
+
+### Règles techniques GSAP
+
+- Utiliser gsap.context().
+- Nettoyer les animations au démontage des composants.
+- Utiliser gsap.matchMedia() pour les breakpoints.
+- Respecter prefers-reduced-motion.
+- Privilégier transform et opacity.
+- Éviter les animations provoquant des recalculs permanents de mise en page.
+- Éviter les conflits entre React, Lenis et ScrollTrigger.
+- Désactiver les animations complexes sur les appareils peu puissants.
+- Ne jamais rendre le contenu invisible si JavaScript échoue.
+
+Durées indicatives :
+
+- Micro-interactions : 150 à 300 ms.
+- Révélation des sections : 500 à 900 ms.
+- Hero : 800 à 1 400 ms.
+- Transitions de pages : 300 à 500 ms.
+
+## 19. THREE.JS ET EXPÉRIENCES 3D
+
+Créer une utilisation pertinente de la 3D.
+
+Fonctionnalités :
+
+- Modèle architectural interactif.
+- Rotation contrôlée d'un modèle.
+- Animation de caméra liée au défilement.
+- Éclairage réaliste.
+- Ombres douces.
+- Matériaux architecturaux.
+- Points d'information interactifs si pertinents.
+
+Utiliser des modèles GLTF ou GLB autorisés et optimisés.
+
+Si aucun modèle n'est disponible, créer une illustration architecturale générique avec des géométries Three.js simples.
+
+Optimisations :
+
+- Chargement différé.
+- Compression des modèles.
+- Textures optimisées.
+- Limitation du DPR.
+- Arrêt du rendu lorsque la scène est hors écran.
+- Gestion de la mémoire GPU.
+- Nettoyage des géométries et matériaux.
+- Alternative statique pour les appareils incompatibles.
+- Respect des préférences de mouvement réduit.
+
+Ne jamais sacrifier la vitesse du catalogue immobilier pour une animation décorative.
+
+## 20. ESPACE ADMINISTRATEUR
+
+Route protégée : `/admin`
+
+Créer un tableau de bord professionnel, responsive et sécurisé.
+
+Modules :
+
+### Tableau de bord
+
+- Nombre de biens publiés.
+- Nombre de biens disponibles.
+- Biens vendus et loués.
+- Demandes de visite.
+- Prospects.
+- Demandes de propriétaires.
+- Statistiques réelles de consultation.
+
+### Gestion des biens
+
+- Ajouter.
+- Modifier.
+- Dupliquer.
+- Archiver.
+- Supprimer avec confirmation.
+- Publier.
+- Dépublier.
+- Mettre en avant.
+- Modifier le statut.
+- Gérer les photographies.
+- Gérer les traductions.
+- Importer CSV ou JSON.
+- Exporter CSV.
+
+Statuts :
+
+- Brouillon.
+- Disponible.
+- Réservé.
+- Loué.
+- Vendu.
+- Archivé.
+
+### Gestion des prospects
+
+- Nom.
+- Téléphone.
+- E-mail.
+- Bien concerné.
+- Source d'acquisition.
+- Date.
+- Conseiller responsable.
+- Statut.
+- Historique.
+- Notes.
+- Prochaine relance.
+
+Sources possibles :
+
+- Site internet.
+- Facebook.
+- Instagram.
+- Google.
+- WhatsApp.
+- Recommandation.
+- Autres.
+
+### Gestion des visites
+
+- Calendrier.
+- Demandes de rendez-vous.
+- Confirmation.
+- Annulation.
+- Affectation à un conseiller.
+- Historique.
+
+### Gestion des contenus
+
+- Articles.
+- Services.
+- FAQ.
+- Coordonnées.
+- Paramètres SEO.
+- Médias.
+- Traductions.
+
+### Gestion des utilisateurs
+
+Rôles :
+
+- Super administrateur.
+- Administrateur.
+- Agent immobilier.
+- Éditeur.
+
+Appliquer les permissions côté serveur et dans la base de données.
+
+Ne pas se limiter à masquer les boutons dans l'interface.
+
+## 21. ARCHITECTURE DE LA BASE DE DONNÉES
+
+Préparer les migrations SQL Supabase.
+
+Tables principales :
+
+- profiles.
+- roles.
+- properties.
+- property_categories.
+- property_images.
+- property_features.
+- property_translations.
+- cities.
+- neighborhoods.
+- agencies.
+- leads.
+- lead_activities.
+- visit_requests.
+- owner_submissions.
+- contact_messages.
+- services.
+- articles.
+- article_categories.
+- favorites.
+- faqs.
+- site_settings.
+- audit_logs.
+
+La table properties doit notamment contenir :
+
+- id.
+- reference.
+- slug.
+- title.
+- description.
+- transaction_type.
+- category_id.
+- price.
+- currency.
+- billing_period.
+- city_id.
+- neighborhood_id.
+- address.
+- latitude.
+- longitude.
+- surface.
+- bedrooms.
+- bathrooms.
+- rooms.
+- furnished.
+- status.
+- featured.
+- published_at.
+- created_at.
+- updated_at.
+
+Créer les relations, contraintes, index et politiques RLS.
+
+Les visiteurs anonymes doivent uniquement pouvoir consulter les biens publiés et autorisés.
+
+Les coordonnées privées des prospects et propriétaires ne doivent jamais être accessibles publiquement.
+
+## 22. MULTILINGUE
+
+Créer une architecture internationale complète :
+
+- Français par défaut.
+- Anglais.
+- Espagnol.
+
+Utiliser un système i18n centralisé.
+
+Traduire :
+
+- Navigation.
+- Boutons.
+- Formulaires.
+- Messages d'erreur.
+- Services.
+- Informations institutionnelles.
+- Contenus immobiliers.
+- Métadonnées SEO.
+
+Conserver la langue sélectionnée.
+
+Ne pas mélanger les langues dans une même interface.
+
+Prévoir une structure URL compatible avec le SEO multilingue.
+
+## 23. RESPONSIVE DESIGN
+
+Concevoir le site en mobile-first.
+
+Tester notamment :
+
+- 320 px.
+- 375 px.
+- 390 px.
+- 768 px.
+- 1024 px.
+- 1440 px.
+- 1920 px.
+
+Exigences :
+
+- Aucun débordement horizontal.
+- Menu mobile fonctionnel.
+- Formulaires adaptés aux écrans tactiles.
+- Boutons suffisamment grands.
+- Images responsives.
+- Galeries utilisables au toucher.
+- Filtres immobiliers ergonomiques.
+- Textes lisibles.
+- Barre de contact mobile.
+- Scènes 3D adaptées ou remplacées par une image.
+
+## 24. SEO AVANCÉ
+
+Optimiser le référencement naturel pour les recherches immobilières au Cameroun.
+
+Mots-clés cibles :
+
+- Agence immobilière Cameroun.
+- Agence immobilière Yaoundé.
+- Agence immobilière Douala.
+- Appartement à louer Yaoundé.
+- Villa à vendre Cameroun.
+- Terrain titré à vendre.
+- Appartement meublé Yaoundé.
+- Immobilier Kribi.
+- Gestion locative Cameroun.
+- Investissement immobilier Cameroun.
+- Expertise immobilière Cameroun.
+
+Exemple de titre SEO pour l'accueil :
+
+« CODECIS Immobilier | Agence immobilière agréée au Cameroun »
+
+Meta description :
+
+« Découvrez les biens immobiliers CODECIS à Yaoundé, Douala et Kribi. Achat, vente, location, gestion locative et accompagnement immobilier. »
+
+Mettre en place :
+
+- Titles uniques.
+- Meta descriptions uniques.
+- Balises H1, H2 et H3 cohérentes.
+- URL propres.
+- Canonical.
+- Open Graph.
+- Twitter Cards.
+- Sitemap XML dynamique.
+- Robots.txt.
+- Hreflang.
+- Redirections 301.
+- Fil d'Ariane.
+- Données structurées JSON-LD.
+- RealEstateAgent.
+- Organization.
+- BreadcrumbList.
+- Article.
+- Données structurées des biens adaptées aux informations réelles.
+- Optimisation des attributs ALT.
+- Maillage interne.
+- Pages 404 personnalisées.
+- Référencement local des agences.
+
+Prévoir le pré-rendu ou le rendu serveur des pages publiques pour faciliter leur indexation.
+
+Les pages administratives et les résultats de filtres sans valeur SEO ne doivent pas être indexés.
+
+Ne pas garantir artificiellement la première position sur Google.
+
+## 25. CONVERSION ET MARKETING DIGITAL
+
+Optimiser chaque parcours pour transformer les visiteurs en prospects.
+
+Intégrer :
+
+- Bouton WhatsApp flottant non intrusif.
+- Appels téléphoniques directs.
+- Demandes de visite.
+- Demandes d'estimation.
+- Formulaires contextualisés.
+- Favoris.
+- Comparateur.
+- Partage des biens.
+- Suggestions de biens similaires.
+- Suivi des paramètres UTM.
+- Attribution des sources de prospects.
+
+Préparer les intégrations :
+
+- Google Analytics 4.
+- Google Search Console.
+- Google Tag Manager.
+- Meta Pixel.
+
+Les traceurs non essentiels doivent respecter les choix de consentement.
+
+Événements à mesurer :
+
+- property_view.
+- property_search.
+- filter_applied.
+- favorite_added.
+- property_shared.
+- whatsapp_click.
+- phone_click.
+- visit_requested.
+- owner_submission.
+- contact_submitted.
+
+Ne pas générer de statistiques fictives.
+
+## 26. PERFORMANCES
+
+Objectifs de qualité :
+
+- LCP inférieur ou égal à 2,5 secondes.
+- INP inférieur ou égal à 200 ms.
+- CLS inférieur ou égal à 0,1.
+- Score Lighthouse Performance cible supérieur à 90 lorsque les conditions de test le permettent.
+- Accessibilité cible supérieure à 95.
+- SEO cible supérieur à 95.
+
+Optimisations :
+
+- WebP et AVIF.
+- Lazy loading.
+- Code splitting.
+- Chargement différé de Three.js.
+- Optimisation des polices.
+- Cache.
+- Compression.
+- Préchargement des ressources critiques.
+- Limitation des dépendances inutiles.
+- Pagination des données.
+- Optimisation des requêtes Supabase.
+
+Mesurer les performances réelles, ne pas annoncer des scores non testés.
+
+## 27. SÉCURITÉ ET ACCESSIBILITÉ
+
+Appliquer :
+
+- HTTPS.
+- Validation frontend et backend.
+- Protection XSS.
+- Protection contre les injections.
+- Limitation des requêtes abusives.
+- Protection antispam.
+- RLS Supabase.
+- Gestion sécurisée des sessions.
+- Contrôle des permissions.
+- Validation des fichiers téléversés.
+- Journalisation des actions administratives.
+- Gestion des erreurs sans fuite d'informations sensibles.
+- Sauvegardes.
+- Consentement et protection des données personnelles.
+
+Respecter autant que possible WCAG 2.2 niveau AA.
+
+Prévoir :
+
+- Navigation clavier.
+- Focus visible.
+- Contrastes suffisants.
+- Labels de formulaires.
+- Textes alternatifs.
+- Gestion accessible des modales.
+- Préférence de mouvement réduit.
+
+## 28. STRUCTURE DU PROJET
+
+Organiser le code proprement :
+
+- src/components/layout
+- src/components/ui
+- src/components/animations
+- src/components/three
+- src/components/properties
+- src/components/forms
+- src/pages
+- src/features/admin
+- src/features/properties
+- src/features/leads
+- src/hooks
+- src/services
+- src/lib
+- src/types
+- src/i18n
+- src/assets
+- src/config
+- supabase/migrations
+- tests
+
+Créer des composants réutilisables.
+
+Centraliser les informations de CODECIS dans un fichier de configuration.
+
+Centraliser les styles, couleurs, espacements et typographies.
+
+Éviter les composants monolithiques et les duplications de code.
+
+## 29. LIVRABLES ATTENDUS
+
+Produire :
+
+- Application frontend complète.
+- Toutes les pages fonctionnelles.
+- Composants réutilisables.
+- Catalogue immobilier.
+- Fiches détaillées.
+- Système de recherche.
+- Animations GSAP.
+- Expérience Three.js.
+- Interface administrateur.
+- Architecture Supabase.
+- Migrations SQL.
+- Fichier .env.example.
+- README.md.
+- Guide de déploiement.
+- Guide de migration des annonces.
+- Rapport de migration.
+- Rapport de tests.
+- Rapport SEO.
+- Documentation de configuration des services externes.
+
+## 30. AUDIT FINAL OBLIGATOIRE
+
+Avant de considérer le projet comme terminé :
+
+1. Vérifier toutes les routes.
+2. Vérifier tous les boutons.
+3. Vérifier les formulaires.
+4. Vérifier les liens WhatsApp.
+5. Vérifier les appels téléphoniques.
+6. Vérifier les filtres.
+7. Vérifier les favoris.
+8. Vérifier le comparateur.
+9. Vérifier les traductions.
+10. Vérifier les animations GSAP.
+11. Vérifier les scènes Three.js.
+12. Vérifier les performances.
+13. Vérifier le responsive.
+14. Vérifier les métadonnées SEO.
+15. Vérifier la sécurité.
+16. Vérifier les permissions administratives.
+17. Vérifier les états d'erreur.
+18. Vérifier les liens externes.
+19. Vérifier les informations récupérées du site original.
+20. Corriger les erreurs TypeScript et les erreurs de console.
+
+Exécuter les tests, le lint, le typecheck et le build de production.
+
+Aucun bouton décoratif sans fonctionnalité.
+
+Aucune page vide.
+
+Aucun faux témoignage.
+
+Aucune statistique inventée.
+
+Aucun Lorem Ipsum.
+
+Aucune fausse confirmation d'envoi de formulaire.
+
+Ne pas prétendre qu'une intégration externe fonctionne si elle n'a pas été configurée et testée.
+
+Commence maintenant la réalisation du projet. Ne te contente pas de décrire ce que tu comptes faire. Génère les fichiers, développe les interfaces et implémente les fonctionnalités progressivement, en conservant un niveau de qualité visuelle élevé sur toutes les pages.

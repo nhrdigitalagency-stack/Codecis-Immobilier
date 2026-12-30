@@ -1,0 +1,6 @@
+{
+  "name": "Codecis Immobilier",
+  "description": "Agence immobilière agréée au Cameroun depuis 2004 : vente, location, gestion locative, sécurisation foncière à Yaoundé et Douala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
