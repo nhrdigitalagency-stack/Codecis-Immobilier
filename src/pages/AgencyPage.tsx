@@ -54,8 +54,8 @@ export default function AgencyPage() {
           </div>
           <div className="lg:col-span-5 aspect-[16/10] overflow-hidden border border-[#21403C]">
             <img
-              src={SITE_MEDIA.cabinetConseil}
-              alt="Équipe conseil CODECIS — illustration"
+              src={SITE_MEDIA.villaJardin}
+              alt="Propriété résidentielle du portefeuille CODECIS Immobilier"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover"
             />

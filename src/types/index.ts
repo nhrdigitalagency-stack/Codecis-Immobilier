@@ -22,7 +22,7 @@ export type PropertyStatus =
   | 'vendu'
   | 'archive';
 
-export type BillingPeriod = 'total' | 'a_confirmer' | 'mois' | 'nuit';
+export type BillingPeriod = 'total' | 'a_confirmer' | 'mois' | 'jour' | 'nuit';
 
 export interface PropertyRecord {
   id: string;

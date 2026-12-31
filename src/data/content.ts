@@ -18,7 +18,7 @@ export const SERVICES_DATA: ServiceRecord[] = [
       'Coordination avec l’étude notariale jusqu’à la remise des clés',
     ],
     benefits: ['Gain de temps sur le terrain', 'Réduction des risques documentaires', 'Suivi transparent'],
-    imageUrl: SITE_MEDIA.villaBastos,
+    imageUrl: SITE_MEDIA.villaJardin,
   },
   {
     id: 'vente',
@@ -36,7 +36,7 @@ export const SERVICES_DATA: ServiceRecord[] = [
       'Appui à la négociation et suivi administratif de la vente',
     ],
     benefits: ['Visibilité auprès d’acheteurs sérieux', 'Confidentialité respectée', 'Interlocuteur unique'],
-    imageUrl: SITE_MEDIA.penthouseBonapriso,
+    imageUrl: SITE_MEDIA.villaGrise,
   },
   {
     id: 'location',
@@ -72,7 +72,7 @@ export const SERVICES_DATA: ServiceRecord[] = [
       'Communication régulière avec les propriétaires',
     ],
     benefits: ['Sérénité patrimoniale', 'Traçabilité administrative', 'Réactivité technique'],
-    imageUrl: SITE_MEDIA.immeubleAkwa,
+    imageUrl: SITE_MEDIA.immeubleR3Gris,
   },
   {
     id: 'expertise',
@@ -105,7 +105,7 @@ export const SERVICES_DATA: ServiceRecord[] = [
       'Orientation vers les démarches techniques et juridiques adaptées',
     ],
     benefits: ['Vision transversale', 'Expérience depuis 2001'],
-    imageUrl: SITE_MEDIA.cabinetConseil,
+    imageUrl: SITE_MEDIA.immeubleCarrele,
   },
   {
     id: 'lotissement',
@@ -122,7 +122,6 @@ export const SERVICES_DATA: ServiceRecord[] = [
       'Suivi des procédures d’immatriculation et de lotissement',
     ],
     benefits: ['Encadrement méthodique', 'Clarté des étapes'],
-    imageUrl: SITE_MEDIA.terrainKribi,
   },
   {
     id: 'construction',
@@ -189,7 +188,6 @@ export const SERVICES_DATA: ServiceRecord[] = [
     ],
     benefits: ['Pratique lors des séjours et tournées de visites'],
     availabilityNote: 'Disponibilité actuelle à confirmer auprès de l’agence de Yaoundé ou de Douala.',
-    imageUrl: SITE_MEDIA.vehiculeExecutif,
   },
 ];
 
@@ -211,7 +209,6 @@ export const ARTICLES_DATA: ArticleRecord[] = [
     status: 'a_valider',
     validationNote: 'À valider par le juriste CODECIS avant publication définitive.',
     readTime: '4 min',
-    imageUrl: SITE_MEDIA.terrainKribi,
   },
   {
     id: 'art-premier-investissement',
@@ -228,7 +225,7 @@ export const ARTICLES_DATA: ArticleRecord[] = [
     publishedAt: '2025-12-22',
     status: 'publie',
     readTime: '5 min',
-    imageUrl: SITE_MEDIA.immeubleAkwa,
+    imageUrl: SITE_MEDIA.immeubleR3Gris,
   },
   {
     id: 'art-gestion-locative',
@@ -245,7 +242,7 @@ export const ARTICLES_DATA: ArticleRecord[] = [
     publishedAt: '2025-12-10',
     status: 'publie',
     readTime: '3 min',
-    imageUrl: SITE_MEDIA.cabinetConseil,
+    imageUrl: SITE_MEDIA.immeubleCarrele,
   },
   {
     id: 'art-choisir-appartement',
@@ -262,7 +259,7 @@ export const ARTICLES_DATA: ArticleRecord[] = [
     publishedAt: '2025-11-28',
     status: 'publie',
     readTime: '4 min',
-    imageUrl: SITE_MEDIA.penthouseBonapriso,
+    imageUrl: SITE_MEDIA.residencePeche,
   },
   {
     id: 'art-investir-diaspora',
@@ -280,7 +277,7 @@ export const ARTICLES_DATA: ArticleRecord[] = [
     status: 'a_valider',
     validationNote: 'Synthèse éditoriale à relire avant diffusion grand public.',
     readTime: '4 min',
-    imageUrl: SITE_MEDIA.villaBastos,
+    imageUrl: SITE_MEDIA.villaJardin,
   },
 ];
 

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { I18nProvider } from './i18n/I18nContext';
 import { UserListsProvider } from './hooks/useUserLists';
 import { SiteHeader } from './components/layout/SiteHeader';
@@ -41,6 +41,11 @@ function ScrollToTop() {
   return null;
 }
 
+function LegacyPropertyRedirect() {
+  const { slug } = useParams<{ slug: string }>();
+  return <Navigate to={slug ? `/biens/${encodeURIComponent(slug)}` : '/biens'} replace />;
+}
+
 export default function App() {
   const [cookieModalOpen, setCookieModalOpen] = useState(false);
 
@@ -70,6 +75,32 @@ export default function App() {
                 <Route path="/mentions-legales" element={<LegalMentionsPage />} />
                 <Route path="/confidentialite" element={<PrivacyPage />} />
                 <Route path="/cgu" element={<TermsPage />} />
+                {/* Redirections des anciennes URL WordPress / PHP v1 */}
+                <Route path="/louer" element={<Navigate to="/biens?transaction=location" replace />} />
+                <Route path="/acheter" element={<Navigate to="/biens?transaction=vente" replace />} />
+                <Route path="/status/a-louer" element={<Navigate to="/biens?transaction=location" replace />} />
+                <Route path="/status/a-vendre" element={<Navigate to="/biens?transaction=vente" replace />} />
+                <Route path="/vendre" element={<Navigate to="/confier-mon-bien?projet=vendre" replace />} />
+                <Route path="/gerer" element={<Navigate to="/confier-mon-bien?projet=gerer" replace />} />
+                <Route path="/a-propos" element={<Navigate to="/agence" replace />} />
+                <Route path="/faq" element={<Navigate to="/#faq" replace />} />
+                <Route path="/mentions" element={<Navigate to="/mentions-legales" replace />} />
+                <Route path="/bien/:slug" element={<LegacyPropertyRedirect />} />
+                <Route path="/property/:slug" element={<LegacyPropertyRedirect />} />
+                <Route path="/en" element={<Navigate to="/" replace />} />
+                <Route path="/en/codecis-en" element={<Navigate to="/" replace />} />
+                <Route path="/en/rent" element={<Navigate to="/biens?transaction=location" replace />} />
+                <Route path="/en/buy" element={<Navigate to="/biens?transaction=vente" replace />} />
+                <Route path="/en/properties" element={<Navigate to="/biens" replace />} />
+                <Route path="/en/property/:slug" element={<LegacyPropertyRedirect />} />
+                <Route path="/en/sell" element={<Navigate to="/confier-mon-bien?projet=vendre" replace />} />
+                <Route path="/en/manage" element={<Navigate to="/confier-mon-bien?projet=gerer" replace />} />
+                <Route path="/en/invest" element={<Navigate to="/investir" replace />} />
+                <Route path="/en/about" element={<Navigate to="/agence" replace />} />
+                <Route path="/en/faq" element={<Navigate to="/#faq" replace />} />
+                <Route path="/en/contact" element={<Navigate to="/contact" replace />} />
+                <Route path="/en/legal-notice" element={<Navigate to="/mentions-legales" replace />} />
+                <Route path="/en/privacy" element={<Navigate to="/confidentialite" replace />} />
                 <Route path="*" element={<NotFoundPage />} />
               </Routes>
             </main>

@@ -1,10 +1,11 @@
 export const SITE_MEDIA = {
-  villaBastos: '/src/assets/images/villa_bastos_yaounde_1798629342347.jpg',
-  penthouseBonapriso: '/src/assets/images/appartement_bonapriso_douala_1798629342699.jpg',
-  immeubleAkwa: '/src/assets/images/immeuble_akwa_commercial_1798629342941.jpg',
-  terrainKribi: '/src/assets/images/terrain_kribi_ocean_1798629343442.jpg',
-  cabinetConseil: '/src/assets/images/cabinet_conseil_codecis_1798629343879.jpg',
-  vehiculeExecutif: '/src/assets/images/vehicule_executif_codecis_1798629344355.jpg',
+  villaJardin: '/assets/aistudio/WhatsApp-Image-2026-05-05-at-17.15.57-1_69de4f74.jpeg',
+  villaGrise: '/assets/aistudio/WhatsApp-Image-2026-10-27-at-09.24.42-2_64ee92df.jpeg',
+  immeubleR3Gris: '/assets/aistudio/WhatsApp-Image-2025-09-11-at-17.06.34_f598f3de.jpeg',
+  immeubleCarrele: '/assets/aistudio/WhatsApp-Image-2026-03-30-at-16.54.21_5b7d8caa.jpeg',
+  residencePeche: '/assets/aistudio/WhatsApp-Image-2026-05-08-at-19.04.55_f2c6b2e9.jpeg',
+  immeubleJaune: '/assets/aistudio/WhatsApp-Image-2026-10-19-at-17.23.28-1-1_adfbff12.jpeg',
+  villaColonnes: '/assets/aistudio/WhatsApp-Image-2026-08-13-at-15.02.51_7c3fcfbd.jpeg',
 } as const;
 
 export const SITE_CONFIG = {

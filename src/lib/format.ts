@@ -16,6 +16,8 @@ export function formatBillingPeriod(period: BillingPeriod): string {
   switch (period) {
     case 'mois':
       return '/ mois';
+    case 'jour':
+      return '/ jour';
     case 'nuit':
       return '/ nuit';
     case 'a_confirmer':

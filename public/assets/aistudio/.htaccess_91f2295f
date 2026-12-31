@@ -1,0 +1,17 @@
+Options -Indexes
+DirectoryIndex router.php index.php
+
+# Apache 2.4 : les fiches JSON sont lues par PHP et ne sont pas accessibles directement.
+<IfModule mod_authz_core.c>
+  <FilesMatch "\.(json)$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+
+# URL propres (/louer, /en/rent, /bien/mon-bien…) : tout ce qui n'est pas un fichier réel passe par router.php.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ router.php [L]
+</IfModule>

@@ -9,10 +9,10 @@ import type {
 } from '../types';
 
 const KEYS = {
-  properties: 'codecis_demo_properties_v1',
+  properties: 'codecis_demo_properties_v2',
   leads: 'codecis_demo_leads_v1',
   submissions: 'codecis_demo_submissions_v1',
-  articles: 'codecis_demo_articles_v1',
+  articles: 'codecis_demo_articles_v2',
   appointments: 'codecis_demo_appointments_v1',
 };
 

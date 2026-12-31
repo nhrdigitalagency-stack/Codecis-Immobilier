@@ -77,11 +77,72 @@ export default function PropertyDetailPage() {
     notify('Lien du bien copié dans le presse-papiers.');
   };
 
+  const pageUrl =
+    typeof window !== 'undefined'
+      ? `${window.location.origin}/biens/${property.slug}`
+      : `${SITE_CONFIG.referenceUrl}biens/${property.slug}`;
+
+  const aboutData: Record<string, unknown> = {
+    '@type': 'Accommodation',
+    name: property.title,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: property.city,
+      addressRegion: property.neighborhood,
+      addressCountry: 'CM',
+    },
+  };
+  if (property.surface !== null && property.surface > 0) {
+    aboutData.floorSize = {
+      '@type': 'QuantitativeValue',
+      value: property.surface,
+      unitCode: 'MTK',
+    };
+  }
+  if (property.rooms !== null && property.rooms > 0) aboutData.numberOfRooms = property.rooms;
+  if (property.bedrooms !== null && property.bedrooms > 0) aboutData.numberOfBedrooms = property.bedrooms;
+
+  const listingJsonLd: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'RealEstateListing',
+    name: property.title,
+    url: pageUrl,
+    description: property.description.slice(0, 155),
+    ...(imgSrc ? { image: [imgSrc.startsWith('http') ? imgSrc : `${SITE_CONFIG.referenceUrl.replace(/\/$/, '')}${imgSrc}`] } : {}),
+    about: aboutData,
+    ...(property.price > 0
+      ? {
+          offers: {
+            '@type': 'Offer',
+            price: property.price,
+            priceCurrency: 'XAF',
+            url: pageUrl,
+          },
+        }
+      : {}),
+  };
+
+  const breadcrumbJsonLd: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE_CONFIG.referenceUrl },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: property.transactionType === 'vente' ? 'Vente' : 'Location',
+        item: `${SITE_CONFIG.referenceUrl}biens?transaction=${property.transactionType}`,
+      },
+      { '@type': 'ListItem', position: 3, name: property.title, item: pageUrl },
+    ],
+  };
+
   return (
     <div className="pt-[74px] pb-24 lg:pb-16 bg-[#F6F4EF] min-h-screen">
       <PageMeta
         title={`${property.title} | CODECIS Immobilier`}
         description={`${property.category} à ${property.city} (${property.reference}) — ${formatFCFA(property.price)}.`}
+        jsonLd={[listingJsonLd, breadcrumbJsonLd]}
       />
 
       {/* Breadcrumb */}

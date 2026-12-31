@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Disallow: /includes/
+Disallow: /biens_data/
+
+# Adapter le domaine si le site n'est pas servi sur codecis.com.
+Sitemap: https://codecis.com/sitemap.xml

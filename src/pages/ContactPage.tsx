@@ -15,16 +15,38 @@ const contactSchema = z.object({
   message: z.string().min(8, 'Merci de préciser votre demande.'),
 });
 
+const INTENT_MAP: Record<string, { service: string; subject: string }> = {
+  visite: { service: 'Achat / Location', subject: 'Demande de visite' },
+  information: { service: 'Achat / Location', subject: 'Demande d’informations' },
+  estimation: { service: 'Expertise & estimation', subject: 'Demande d’estimation' },
+  gestion: { service: 'Gestion locative', subject: 'Gestion locative' },
+  confier: { service: 'Vente immobilière', subject: 'Confier un bien' },
+  autre: { service: 'Achat / Location', subject: 'Autre demande' },
+};
+
 export default function ContactPage() {
   const [params] = useSearchParams();
-  const initialService = params.get('service') || 'Achat / Location';
+  const intentParam = params.get('intent') || '';
+  const refParam = params.get('ref') || '';
+  const matchedProperty = refParam
+    ? dataService.getProperties().find((p) => p.slug === refParam || p.reference === refParam)
+    : undefined;
+  const intentConfig = INTENT_MAP[intentParam];
+
+  const initialService = params.get('service') || intentConfig?.service || 'Achat / Location';
+  const initialSubject = matchedProperty
+    ? `${intentConfig?.subject || 'Demande d’informations'} — ${matchedProperty.reference}`
+    : intentConfig?.subject || '';
+  const initialMessage = matchedProperty
+    ? `Bonjour CODECIS, je souhaite obtenir des informations concernant le bien « ${matchedProperty.title} » (réf. ${matchedProperty.reference}).`
+    : '';
 
   const [fullName, setFullName] = useState('');
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
-  const [subject, setSubject] = useState('');
+  const [subject, setSubject] = useState(initialSubject);
   const [service, setService] = useState(initialService);
-  const [message, setMessage] = useState('');
+  const [message, setMessage] = useState(initialMessage);
   const [consent, setConsent] = useState(false);
   const [honeypot, setHoneypot] = useState('');
   const [error, setError] = useState('');

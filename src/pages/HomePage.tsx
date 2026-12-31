@@ -17,11 +17,11 @@ gsap.registerPlugin(ScrollTrigger);
 const ArchitecturalExperience = lazy(() => import('../components/three/ArchitecturalExperience'));
 
 const CATEGORY_CARDS = [
-  { label: 'Appartements', category: 'Appartement', image: SITE_MEDIA.penthouseBonapriso },
-  { label: 'Villas', category: 'Villa', image: SITE_MEDIA.villaBastos },
+  { label: 'Appartements', category: 'Appartement', image: SITE_MEDIA.residencePeche },
+  { label: 'Villas', category: 'Villa', image: SITE_MEDIA.villaJardin },
   { label: 'Studios', category: 'Studio' },
-  { label: 'Terrains', category: 'Terrain', image: SITE_MEDIA.terrainKribi },
-  { label: 'Immeubles', category: 'Immeuble', image: SITE_MEDIA.immeubleAkwa },
+  { label: 'Terrains', category: 'Terrain' },
+  { label: 'Immeubles', category: 'Immeuble', image: SITE_MEDIA.immeubleR3Gris },
   { label: 'Locaux professionnels', category: 'Bureau' },
   { label: 'Biens meublés', category: '', furnished: 'true' },
   { label: 'Fonds de commerce', category: 'Fonds de commerce' },
@@ -175,8 +175,8 @@ export default function HomePage() {
       <section className="hero-section relative min-h-[82svh] sm:min-h-[88vh] flex items-center bg-[#102C29] text-[#F6F4EF] overflow-hidden pt-24 pb-16 sm:pb-24">
         <div className="absolute inset-0 overflow-hidden">
           <img
-            src={SITE_MEDIA.villaBastos}
-            alt="Illustration architecturale contemporaine"
+            src={SITE_MEDIA.villaJardin}
+            alt="Villa résidentielle avec jardin — CODECIS Immobilier"
             referrerPolicy="no-referrer"
             className="hero-photo-mask h-full w-full object-cover opacity-55"
           />
@@ -345,8 +345,8 @@ export default function HomePage() {
             <div className="lg:col-span-7 grid grid-cols-12 gap-4 items-end">
               <div className="col-span-8 overflow-hidden aspect-[4/3] bg-[#102C29]">
                 <img
-                  src={SITE_MEDIA.cabinetConseil}
-                  alt="Conseil et accompagnement immobilier CODECIS"
+                  src={SITE_MEDIA.villaGrise}
+                  alt="Villa résidentielle — portefeuille CODECIS Immobilier"
                   referrerPolicy="no-referrer"
                   loading="lazy"
                   className="parallax-media h-[114%] w-full object-cover"
@@ -354,8 +354,8 @@ export default function HomePage() {
               </div>
               <div className="col-span-4 overflow-hidden aspect-[3/4] bg-[#102C29]">
                 <img
-                  src={SITE_MEDIA.immeubleAkwa}
-                  alt="Illustration d’immeuble tertiaire"
+                  src={SITE_MEDIA.villaColonnes}
+                  alt="Résidence à colonnes — portefeuille CODECIS Immobilier"
                   referrerPolicy="no-referrer"
                   loading="lazy"
                   className="parallax-media h-[114%] w-full object-cover"
@@ -468,8 +468,8 @@ export default function HomePage() {
           </div>
           <div className="lg:col-span-5 aspect-[4/3] overflow-hidden bg-[#102C29]">
             <img
-              src={SITE_MEDIA.terrainKribi}
-              alt="Illustration côtière à Kribi"
+              src={SITE_MEDIA.immeubleCarrele}
+              alt="Immeuble résidentiel — investissement immobilier au Cameroun"
               referrerPolicy="no-referrer"
               loading="lazy"
               className="parallax-media h-[112%] w-full object-cover"
@@ -632,7 +632,7 @@ export default function HomePage() {
       </section>
 
       {/* SECTION 14: FAQ accessible */}
-      <section className="border-t border-[#DDD8CE] bg-[#EDE9E0]">
+      <section id="faq" className="scroll-mt-20 border-t border-[#DDD8CE] bg-[#EDE9E0]">
         <div className="mx-auto max-w-[1000px] px-4 sm:px-6 py-16 sm:py-24 lg:px-10">
           <div className="reveal-block text-center mb-12">
             <div className="text-[12px] font-mono tracking-[0.05em] text-[#9A7C4F]">

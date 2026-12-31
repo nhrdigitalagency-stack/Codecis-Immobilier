@@ -5,8 +5,9 @@ import type { PropertyRecord } from '../types';
  * Base initiale de migration issue du cahier des charges (section 9).
  * Les champs non confirmés sur les fiches originales (surface, pièces, périodicité
  * de loyer, photographies originales) restent volontairement à null / a_confirmer.
- * Les visuels fournis servent d'illustrations architecturales temporaires jusqu'à
- * l'importation des photographies authentiques de codecis.com.
+ * Les photographies réelles fournies par CODECIS (filigranées) remplacent les
+ * anciennes illustrations. Les fichiers reçus n'incluant pas de référence bien,
+ * l'association exacte photo ↔ annonce doit être confirmée en agence.
  */
 export const INITIAL_PROPERTIES: PropertyRecord[] = [
   {
@@ -33,10 +34,10 @@ export const INITIAL_PROPERTIES: PropertyRecord[] = [
     description:
       'Villa meublée proposée à la vente à Kribi. Les caractéristiques techniques détaillées (surface parcellaire, nombre de pièces, équipements exacts) et les photographies d’origine sont transmises par l’agence sur demande lors de la validation du dossier.',
     features: ['Bien meublé', 'Dossier de vente suivi par CODECIS', 'Visite sur rendez-vous'],
-    imageUrl: SITE_MEDIA.terrainKribi,
-    isIllustrationImage: true,
+    imageUrl: SITE_MEDIA.villaJardin,
+    isIllustrationImage: false,
     blueprintVariant: 'villa',
-    verificationNote: 'Fiche en cours de migration depuis codecis.com — disponibilité et pièces à confirmer en agence.',
+    verificationNote: 'Photographie réelle CODECIS — association exacte à la référence COD-KBI-001 à confirmer en agence.',
     lat: 2.937,
     lng: 9.91,
   },
@@ -64,10 +65,10 @@ export const INITIAL_PROPERTIES: PropertyRecord[] = [
     description:
       'Immeuble situé dans le secteur d’Abang proposé à la vente. Les plans, niveaux, revenus locatifs éventuels et pièces foncières sont à vérifier auprès de la direction de Yaoundé.',
     features: ['Usage patrimonial ou locatif', 'Accompagnement juridique CODECIS', 'Visite accompagnée'],
-    imageUrl: SITE_MEDIA.immeubleAkwa,
-    isIllustrationImage: true,
+    imageUrl: SITE_MEDIA.immeubleCarrele,
+    isIllustrationImage: false,
     blueprintVariant: 'building',
-    verificationNote: 'Fiche issue de l’inventaire initial — surface exacte et photos originales à rattacher.',
+    verificationNote: 'Photographie réelle CODECIS — association exacte à la référence COD-YDE-002 et surfaces à confirmer en agence.',
     lat: 3.82,
     lng: 11.49,
   },
@@ -95,10 +96,10 @@ export const INITIAL_PROPERTIES: PropertyRecord[] = [
     description:
       'Résidence de standing de type ministre située à la Cité Verte, Yaoundé. La périodicité exacte du loyer, les conditions de bail et les modalités de visite sont confirmées directement par notre agence de Yaoundé.',
     features: ['Quartier Cité Verte', 'Contrat encadré par CODECIS', 'Disponibilité à confirmer'],
-    imageUrl: SITE_MEDIA.penthouseBonapriso,
-    isIllustrationImage: true,
+    imageUrl: SITE_MEDIA.residencePeche,
+    isIllustrationImage: false,
     blueprintVariant: 'villa',
-    verificationNote: 'Périodicité locative (mensuelle ou autre) non confirmée dans le flux initial.',
+    verificationNote: 'Photographie réelle CODECIS — association exacte à la référence COD-YDE-003 et périodicité locative à confirmer.',
     lat: 3.878,
     lng: 11.492,
   },
@@ -126,9 +127,10 @@ export const INITIAL_PROPERTIES: PropertyRecord[] = [
     description:
       'Immeuble R+3 situé à Awae, Yaoundé. Bien adapté à un projet d’investissement locatif ou institutionnel sous réserve d’audit technique et foncier complet en agence.',
     features: ['Structure R+3', 'Secteur Awae, Yaoundé', 'Accompagnement notarial'],
+    imageUrl: SITE_MEDIA.immeubleR3Gris,
     isIllustrationImage: false,
     blueprintVariant: 'building',
-    verificationNote: 'En attente d’importation des photographies d’origine et des surfaces par niveau.',
+    verificationNote: 'Photographie réelle CODECIS (R+3) — association exacte à la référence COD-YDE-004 et surfaces à confirmer.',
     lat: 3.831,
     lng: 11.552,
   },
@@ -156,9 +158,10 @@ export const INITIAL_PROPERTIES: PropertyRecord[] = [
     description:
       'Immeuble moderne de type R+1 implanté à Ahala, Yaoundé. Dossier technique et situation foncière consultables au siège social de Mvog-Mbi.',
     features: ['Structure R+1', 'Secteur Ahala, Yaoundé', 'Visite sur rendez-vous'],
+    imageUrl: SITE_MEDIA.immeubleJaune,
     isIllustrationImage: false,
     blueprintVariant: 'building',
-    verificationNote: 'Plan schématique affiché en attente des visuels authentiques.',
+    verificationNote: 'Photographie réelle CODECIS (R+1) — association exacte à la référence COD-YDE-005 à confirmer en agence.',
     lat: 3.816,
     lng: 11.498,
   },
@@ -186,10 +189,10 @@ export const INITIAL_PROPERTIES: PropertyRecord[] = [
     description:
       'Villa située au quartier Bastos à Yaoundé, secteur résidentiel et diplomatique recherché. Les informations détaillées de superficie, d’aménagements et de titre foncier sont communiquées lors de la prise de contact.',
     features: ['Quartier Bastos', 'Accompagnement juridique', 'Dossier disponible sur rendez-vous'],
-    imageUrl: SITE_MEDIA.villaBastos,
-    isIllustrationImage: true,
+    imageUrl: SITE_MEDIA.villaGrise,
+    isIllustrationImage: false,
     blueprintVariant: 'villa',
-    verificationNote: 'Photographie d’illustration architecturale en attente des clichés vérifiés.',
+    verificationNote: 'Photographie réelle CODECIS — association exacte à la référence COD-YDE-006 à confirmer en agence.',
     lat: 3.89,
     lng: 11.515,
   },
@@ -335,10 +338,10 @@ export const INITIAL_PROPERTIES: PropertyRecord[] = [
     description:
       'Résidence de très grand standing de type ambassadeur à Bastos, Yaoundé. Destinée aux représentations diplomatiques, organisations internationales ou directions générales. Dossier confidentiel communiqué sur demande vérifiée.',
     features: ['Quartier diplomatique Bastos', 'Dossier confidentiel', 'Visite sur accréditation'],
-    imageUrl: SITE_MEDIA.villaBastos,
-    isIllustrationImage: true,
+    imageUrl: SITE_MEDIA.villaColonnes,
+    isIllustrationImage: false,
     blueprintVariant: 'villa',
-    verificationNote: 'Périodicité locative et fiches techniques détaillées à confirmer en agence.',
+    verificationNote: 'Photographie réelle CODECIS — association exacte à la référence COD-YDE-011 et périodicité à confirmer.',
     lat: 3.893,
     lng: 11.512,
   },
